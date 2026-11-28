@@ -1,0 +1,6 @@
+{
+  "name": "Sonora",
+  "description": "Local MP3 music player PWA with client-side ID3 metadata parsing, online cover art and lyrics lookup, and IndexedDB persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
